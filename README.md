@@ -7,6 +7,12 @@ IntakeFlow lets a firm create reusable checklists (templates), send them as requ
 > Note: this app lives in a monorepo (`frontend/` + `backend/`). This README covers the whole project.
 
 ---
+## Live demo
+
+- App: [http://32.237.98.220](http://32.237.98.220)
+- API: [http://32.237.98.220:8000/docs](http://32.237.98.220:8000/docs)
+
+> EC2 free-tier demo. Instance must be running; IP can change if the instance is stopped/started.
 
 ## Problem
 
